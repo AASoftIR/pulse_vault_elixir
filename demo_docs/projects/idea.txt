@@ -1,0 +1,1 @@
+Build a small local-first tool that protects people from accidental data loss.

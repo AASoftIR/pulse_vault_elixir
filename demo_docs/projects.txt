@@ -1,0 +1,2 @@
+PulseVault idea:
+A local-first anti-data-loss tool that turns ordinary folders into recoverable timelines.

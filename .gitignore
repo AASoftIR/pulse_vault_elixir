@@ -1,0 +1,12 @@
+/_build/
+/cover/
+/deps/
+/doc/
+/.elixir_ls/
+*.ez
+*.beam
+*.dump
+.env
+.pulse_vault/
+demo_vault/
+rescue_*/
