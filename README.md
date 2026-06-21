@@ -135,17 +135,6 @@ Then edit/delete files in `vault_test`, scan again, and open the report.
 | Binary/crypto work | SHA-256 file hashes and ledger hash chain |
 | Mix tasks | all user commands live in `lib/mix/tasks` |
 
-## GitHub push
-
-```powershell
-git init
-git add .
-git commit -m "Add PulseVault Elixir project"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/pulse_vault.git
-git push -u origin main
-```
-
 ## Next upgrade ideas
 
 - Add encryption using Erlang `:crypto.crypto_one_time_aead`
